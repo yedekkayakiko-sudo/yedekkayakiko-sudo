@@ -16,6 +16,7 @@
 
 | Proje | Hikâyesi | Teknoloji |
 |---|---|---|
+| 🌴 [**Yıllık İzin Hesaplayıcı**](https://github.com/yedekkayakiko-sudo/yillik-izin-hesaplayici) | **İzin hesabı saniyeler içinde:** İş Kanunu m.53'teki asgari sürelere göre hak edişi çıkarır | HTML + JavaScript |
 | 💒 [**Canlı Düğün**](https://github.com/yedekkayakiko-sudo/canli-dugun) | **Ekranın başındaki herkes davetli!** Yorumlarla halaya girilen, hediyelerle takı takılan interaktif canlı yayın düğünü | JavaScript |
 | 🏛️ [**Filozoflar Tartışıyor**](https://github.com/yedekkayakiko-sudo/filozoflar-tartisiyor) | **Antik Yunan terminaline indi:** Sen konuyu ver, Sokrates, Platon, Aristoteles ve Nietzsche kapışsın | Node.js |
 | 🐣 [**Yuva**](https://github.com/yedekkayakiko-sudo/yuva-android) | **Cebinde bir can:** Telefonunda yaşayan ve seninle büyüyen yaratık denemesi | Android |
